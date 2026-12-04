@@ -1,5 +1,5 @@
 context:
-  version: "1.21.0"
+  version: "1.22.0"
 
 package:
   name: circleci
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/CircleCI-Public/circleci-cli/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 2d10a15e931368ef949bb19253d92102b87af8191f0897aa8925aaba91d709fa
+  sha256: 1fe09fb30016b4a60a0c20f53b910b1eefa4bed7f31593f5f4e0c13a025cd3cb
 
 build:
   number: 0
